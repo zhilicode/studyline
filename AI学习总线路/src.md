@@ -200,6 +200,7 @@
 ## 📚 附录：学习资料推荐
 
 ### 推荐平台
+- [资料星球](https://resources.packscena.com/) — 中文学习与创作资料目录，可按“AI与编程”分类检索并预览部分条目；目前浏览和领取免费，具体资源可跳转夸克或百度网盘，使用条件以分享页为准。
 - Coursera《DeepLearning Specialization》
 - Stanford CS231n / CS224n / CS25
 - NVIDIA DLI、huggingface.co、DeepMind 教程
